@@ -1,6 +1,6 @@
-##Week 1
+## Week 1
 
-Wednesday July 06
+# Wednesday July 06
 
 What we worked on
 * 
