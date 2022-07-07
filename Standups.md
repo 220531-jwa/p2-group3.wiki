@@ -20,4 +20,34 @@ What we will work on
 Roadblocks
 * No road blocks so far.
 
+
+
+<hr>
+
+### Friday July 8th
+What we worked on
+*
+
+
+What we will work on
+* 
+
+
+
+Roadblocks
+* 
+
 ## Week 2...
+
+### Monday July 1th
+What we worked on
+*
+
+
+What we will work on
+* 
+
+
+
+Roadblocks
+* 
