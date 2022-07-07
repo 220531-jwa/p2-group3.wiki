@@ -8,19 +8,14 @@ What we worked on
 * Thought up User Stories.
 * Setup our database design.
 
-
 What we will work on
 * Sketch out Front-End.
 * Map out End-Points for Back-End. (What we need from data set)
 * We need to implement deletes
     - making sure that deletes cascade correctly.
 
-
-
 Roadblocks
 * No road blocks so far.
-
-
 
 <hr>
 
@@ -28,26 +23,20 @@ Roadblocks
 What we worked on
 *
 
-
 What we will work on
 * 
-
-
 
 Roadblocks
 * 
 
 ## Week 2...
 
-### Monday July 1th
+### Monday July 11th
 What we worked on
 *
 
-
 What we will work on
 * 
-
-
 
 Roadblocks
 * 
