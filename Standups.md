@@ -2,7 +2,7 @@
 
 ### Thursday July 07
 What we worked on
-* Came up with a group of ideas for prjct 2
+* Came up with a group of ideas for projct 2
 * Web Application was approved by client.
 * Setup MVPS and Stretch Goals
 * Thought up User Stories.
@@ -20,14 +20,25 @@ Roadblocks
 <hr>
 
 ### Friday July 8th
+
 What we worked on
-*
+* Created the front-end endpoint design
+* Created the skeleton to connect front-end to back-end
+* Robert created the user model and user stubs for the service and DAO
+* Robert Created user service test for user log in
+* Josh and Theresa assigned feature files to start on
+* Learned how to create branching and assigned one person to approve push's to main
 
 What we will work on
-* 
+*  Will review the database design and implement any corrections
+*  Continue working on feature files
+*  Robert will be testing features for the User Service
+*  Josh will continue working on the getting Dog features implemented
 
 Roadblocks
-* 
+* May have a problem with the database design
+
+<hr>
 
 ## Week 2...
 
