@@ -44,10 +44,14 @@ Roadblocks
 
 ### Monday July 11th
 What we worked on
-*
+* Completed all our feature and test files
+* Completed end points
+* Completed basic front-end design
+* Successful branching of all merges
 
-What we will work on
-* 
+What we will work on today
+* Laying out the test plan
+* Complete the Login feature
 
 Roadblocks
-* 
+* N/A
