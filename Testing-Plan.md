@@ -7,30 +7,30 @@ Gerard Prats, Robert Randolph, Josh Friesner, and Theresa Sherman
 OBJECTIVES AND TASKS
 
 ***
-Objectives
+## Objectives
 
 
 
 Here you should detail the objectives that are supported by your test strategy. This is where you discuss roles and responsibilities, communication tools, and any source documentation which you discuss any deliverables your company offers.
 
 
-Tasks
+### Tasks
 
 Provide some information about each task you’ve defined in your overall testing strategy. This section can include, for instance, details about testing, test result analysis, reporting, etc.
 
 ***
-SCOPE
+## SCOPE
 
-General
+### General
 
 Describe what exactly you’ll be testing and in what depth. Are you testing all of the units of products, the integration of all units, etc?
 
-Tactics
+### Tactics
 
 Talk about how your team will complete the types of testing specified in the “Scope” section of the document. For example, what procedures will you put in place for communication across teams. How will set aside time to make sure that everyone completes the tasks that are in scope?
 
 ***
-TESTING STRATEGY
+## TESTING STRATEGY
 
 What is your overall approach to testing applications? How will you guarantee that all features of an application are thoroughly tested? You should be as specific as possible here, providing information about key strategies, tools, and activities that you will make use of to achieve this goal.
 
@@ -109,26 +109,26 @@ Participants:
 Methodology:
 
 ***
-HARDWARE REQUIREMENTS
+## HARDWARE REQUIREMENTS
 
 What are the hardware requirements for writing and running your tests?
 
 ***
-ENVIRONMENT REQUIREMENTS
+## ENVIRONMENT REQUIREMENTS
 
 Specify the required and desired properties of the test environment. What type of hardware, for instance, is required to set up the environment? What type of software? What types of tools do you need to run the tests?
 
 Where will you acquire these resources?
 
 ***
-TEST SCHEDULE
+## TEST SCHEDULE
 
 Define some key test milestones in the project schedule. How much time will it take to reach each of these milestones?
 
 Define any additional test milestones needed. Estimate the time required to do each testing task. Specify the schedule for each testing task and test milestone. For each testing resource (that is, facilities, tools, and staff), specify its periods of use.
 
 ***
-CONTROL PROCEDURES
+## CONTROL PROCEDURES
 
 Problem Reporting
 
@@ -139,22 +139,22 @@ Change Requests
 Here you’ll record the process of modifications to the software. Who, for instance, will approve the changes and what would be the criteria for including the changes to the current product. If the changes will affect existing programs, these modules need to be identified.
 
 ***
-FEATURES TO BE TESTED
+## FEATURES TO BE TESTED
 
 Provide a comprehensive list of the features you will test.
 
 ***
-FEATURES NOT TO BE TESTED
+## FEATURES NOT TO BE TESTED
 
 Which features will NOT be tested? If not, why have you decided not to test them?
 
 ***
-RESOURCES/ROLES & RESPONSIBILITIES
+## RESOURCES/ROLES & RESPONSIBILITIES
 
 Define the roles and responsibilities for this project and specify who will be taking on those roles and responsibilities. Who, for instance, will design the test cases? Who will set up the test environment?
 
 ***
-SCHEDULES
+## SCHEDULES
 
 Deliverables
 
@@ -164,12 +164,12 @@ Identify the deliverable documentation. Examples include:
 ⦁    Test Summary Reports
 
 ***
-DEPENDENCIES
+## DEPENDENCIES
 
 What are some of the constraints or limitations on testing?
 
 ***
-RISKS/ASSUMPTIONS
+## RISKS/ASSUMPTIONS
 
 
 
@@ -183,7 +183,7 @@ TOOLS
 Which automation tools and bug tracking tools are you using?
 
 ***
-APPROVALS
+## APPROVALS
 
 
 
