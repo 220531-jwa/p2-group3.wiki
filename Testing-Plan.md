@@ -4,10 +4,12 @@ Gerard Prats, Robert Randolph, Josh Friesner, and Theresa Sherman
 
 07/08/2022
 
-OBJECTIVES AND TASKS
-
 ***
-## Objectives
+
+## OBJECTIVES AND TASKS
+
+
+### Objectives
 
 
 
