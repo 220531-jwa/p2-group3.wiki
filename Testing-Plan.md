@@ -12,7 +12,7 @@ Gerard Prats, Robert Randolph, Josh Friesner, and Theresa Sherman
 ### Objectives
 
 
-To verify the functionality of the API and to make sure the API meets the MVP requirements. Also to make sure the API doesn't have defects.
+To verify the functionality of the API and front-end to make sure the they meet the MVP requirements. Also to make sure the API doesn't have defects.
 
 ### Tasks
 
