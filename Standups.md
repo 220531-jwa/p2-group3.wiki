@@ -74,4 +74,4 @@ What we will work on today
 * With additional time, we will assign new tasks what still needs to be worked on from Kanban
 
 Roadblocks
-* Theresa forgetting to push to staging
+* None
