@@ -60,18 +60,18 @@ Roadblocks
 
 ### Tuesday July 12th
 What we worked on
-*Theresa completed back-end for createReservation
-*Worked as a team in creating our Test Plan Document
-*Created the Test Cases Template
-*Josh finished the back-end for GetAllReservations and GetReservationsById, almost finished front-end as well
-*Robert worked on the Login and Logout, createNewUser, GetUserByUsername
+* Theresa completed back-end for createReservation
+* Worked as a team in creating our Test Plan Document
+* Created the Test Cases Template
+* Josh finished the back-end for GetAllReservations and GetReservationsById, almost finished front-end as well
+* Robert worked on the Login and Logout, createNewUser, GetUserByUsername
 
 What we will work on today
-*Fill in Test Cases Template
-*Josh will finish front-end of GetAllReservations and GetReservationsById and will run test cases
-*Theresa will finish front-end of createReservation and run test cases
-*Will be finishing UserService and make his front-end for createNewUser and GetUserByUsername
-*With additional time, we will assign new tasks what still needs to be worked on from Kanban
+* Fill in Test Cases Template
+* Josh will finish front-end of GetAllReservations and GetReservationsById and will run test cases
+* Theresa will finish front-end of createReservation and run test cases
+* Will be finishing UserService and make his front-end for createNewUser and GetUserByUsername
+* With additional time, we will assign new tasks what still needs to be worked on from Kanban
 
 Roadblocks
-*Theresa forgetting to push to staging
+* Theresa forgetting to push to staging
