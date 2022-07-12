@@ -12,7 +12,8 @@ Gerard Prats, Robert Randolph, Josh Friesner, and Theresa Sherman
 ### Objectives
 
 
-To verify the functionality of the API and front-end to make sure the they meet the MVP requirements. Also to make sure defects get detected and fixed before deployement.
+To verify the functionality of the API and front-end to make sure the they meet the MVP requirements. 
+To make sure defects get detected and fixed before deployment.
 
 ### Tasks
 
@@ -44,6 +45,7 @@ The user stories we will focus on are as follows:
 ***
 ## TESTING STRATEGY
 
+Once we have ran tests we will, as a team, update the use of our Test Cases document.
 Unit Testing
 
 Definition:
