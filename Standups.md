@@ -75,3 +75,23 @@ What we will work on today
 
 Roadblocks
 * None
+
+<hr> 
+
+### Wednesday July 13th
+What we worked on
+* Theresa completed front-end for createReservation
+* Gerard worked on the back-end for createDog
+* Updated Test Plan Document as a team
+* Robert finished Service Tests and all of the back-end for Services
+* Josh worked on completing front-end for reservations and started working on reservations Tests
+
+What we will work on today
+* Robert will be working on the front-end for users and services
+* Theresa will implement services into the createReservation 
+* Theresa will run test cases for createReservation
+* Theresa and Josh will team up to implement update an existing reservation
+* Gerard will be finishing the back-end of createDog and start on the front-end
+
+Roadblocks
+* None
