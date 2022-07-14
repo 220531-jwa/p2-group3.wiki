@@ -95,3 +95,25 @@ What we will work on today
 
 Roadblocks
 * None
+
+<hr>
+
+### Thursday July 14th
+What we worked on
+* Theresa is making changes to the front-end of createReservation and updating back-end
+* Robert finished the front-end for the users
+* Josh completed testing on getAllReservations
+* Gerard completed the back-end for dogs
+
+What we will work on today
+* Robert and Josh will work together to update users
+* Gerard will be working on dogs tests and work on front-end
+* Theresa will continue to work on createReservation and get it fully functional with tests completed also
+* Theresa and Josh will team up to implement update an existing reservation
+* Robert and Josh will work together on reviewing Testing and place into done
+
+Roadblocks
+* Josh was having difficulty on passing in a specific user on the JUnit tests on the reservations side
+* Theresa was having issues terminating what was using port 8080 - now resolved.
+* Theresa was unable to connect to db to retrieve user data
+
