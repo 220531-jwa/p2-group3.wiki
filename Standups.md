@@ -122,12 +122,31 @@ Roadblocks
 ### Friday July 15th
 
 What we worked on
-* 
+* Robert added services endpoint to get the services from the database
+* As a team we completed a Peer-Review of Project
+* Robert added a metadata endpoint to return all Enums in server being used
+* Robert implemented the update reservation by id for the front-end
+* Gerard started working on front-end for dogs
+* Robert fixed a bug in the Driver
+* Josh worked on edit patch for the reservation
+* Josh rearranged code in front-end for reservation so it is all combined
+* Theresa worked on front-end for createReservation
 
 What we will work on
-*  
+* Josh will be rearranging code in front-end for Users so it is all combined
+* Robert will be implementing two buttons to go to the dogs side and reservation
+* Gerard will be fixing the dog endpoint and refactoring the code to implement it
+* Theresa will be connecting front-end to back-end of createReservation to ensure data is being entered into database
+* Robert will be working on fixing the database schema to implement Service Table 
+* As a team we will complete the Presentation PowerPoint
+* We will work as a team to overcome any challenges we are having individually in moving our assigned tasks to the finish line
+* Complete the READ.me file as a group
 
 Roadblocks
-* 
+* Robert was having issues with Driver class- was able to find the bug!
+* Didn't have reference table for Services and was unable to pull anything in
+* Theresa is having difficulty with createReservation due to limited experience 
+
+
 
 
