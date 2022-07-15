@@ -117,3 +117,17 @@ Roadblocks
 * Theresa was having issues terminating what was using port 8080 - now resolved.
 * Theresa was unable to connect to db to retrieve user data
 
+<hr>
+
+### Friday July 15th
+
+What we worked on
+* 
+
+What we will work on
+*  
+
+Roadblocks
+* 
+
+
