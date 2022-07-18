@@ -147,6 +147,24 @@ Roadblocks
 * Didn't have reference table for Services and was unable to pull anything in
 * Theresa is having difficulty with createReservation due to limited experience 
 
+<hr>
 
+## Week 3
 
+### Monday July 18th
+What we worked on
+* Theresa ran tests and completed test cases for createReservation
+* Robert completed Selenium/Cucumber tests for the User Profile
+* Completed peer review of project progress
+* Gerard finished most of the service tests for Dogs - GetAllDogs
+* Josh completed front-end compilation with all pages
+* Completed a critique session as a team to improve on what they did well and can improve on next project
+* Compiled presentation PowerPoint and determined presentation order
+* Robert completed code cleaning to improve appearance of project code
+
+What we will work on
+* Team Presentation today
+
+Roadblocks
+* None
 
